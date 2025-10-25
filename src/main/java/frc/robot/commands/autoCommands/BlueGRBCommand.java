@@ -39,6 +39,7 @@ public class BlueGRBCommand extends SequentialCommandGroup {
     // Add your commands in the addCommands() call, e.g.
     // addCommands(new FooCommand(), new BarCommand());
     addCommands(
+        new WaitCommand(5),
         driveSubsystem.reefAlignCommand(() -> TrajectoryConstants.BLUE_G),
         new WaitCommand(0.5),
         new ParallelCommandGroup(

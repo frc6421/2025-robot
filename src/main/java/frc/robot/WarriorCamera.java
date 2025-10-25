@@ -279,7 +279,7 @@ public class WarriorCamera implements Sendable {
   @Override
   public void initSendable(SendableBuilder builder) {
     builder.setSmartDashboardType(camera.getName());
-    builder.addBooleanProperty(camera.getName() + " has target?", () -> latestCameraResult.hasTargets(), null);
+    builder.addBooleanProperty(camera.getName() + " has 2 targets?", () -> latestCameraResult.getTargets().size() >= 2, null);
     builder.addDoubleProperty(camera.getName() + " Ambiguity", () -> getAmbiguity(), null);
   }
 }

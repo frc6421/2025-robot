@@ -39,6 +39,7 @@ public class RedHRBCommand extends SequentialCommandGroup {
     // Add your commands in the addCommands() call, e.g.
     // addCommands(new FooCommand(), new BarCommand());
     addCommands(
+      new WaitCommand(5),
         driveSubsystem.reefAlignCommand(() -> TrajectoryConstants.RED_H),
         new WaitCommand(0.5),
         new ParallelCommandGroup(
