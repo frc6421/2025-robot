@@ -47,6 +47,7 @@ public class ElevatorSubsystem extends SubsystemBase {
   private PositionVoltage voltageRequest;
 
   public String commandStep = "";
+public Command getElevatorHeight;
 
   public static final class ElevatorConstants {
     // CAN ID's
